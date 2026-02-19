@@ -1,0 +1,32 @@
+Steps for Anaconda software:
+Download Anaconda software from the below link:(version: Anaconda3 5.3.1 64-bit)
+https://repo.anaconda.com/archive/
+
+Open Microsoft command prompt and install as below with internet connected to your laptop or desktop
+pip3 install numpy
+pip3 install pandas
+pip3 install matplotlib
+pip3 install pillow
+pip3 install seaborn
+pip3 install keras
+pip3 install h5py==2.10.0
+pip3 install tensorflow==1.14.0
+pip3 install keras==2.3.1
+
+Steps to run the code:
+1.Create a dataset folder for CASIA2 dataset 
+
+Steps to download the dataset from the link below:
+https://www.kaggle.com/sophatvathana/casia-dataset
+Use only CASIA2 dataset(Au & Tp folders present)
+Train below images:
+AU: use 6443 images
+Tp: use 4418 images only
+
+2.First run the create_dataset_csv_file file in IDLE for reading the dataset.
+3.Then ForgedImages.csv & AuthenticImages.csv files are created.
+4.Create one file(dataset.csv) from 2 files(ForgedImages.csv & AuthenticImages.csv) as shown in the dataset.csv file 
+5.Create a new column as 0 for Au images & 1 for Tp images as shown in the dataset.csv file 
+6.Open Image Forgery Detection - GUI file in IDLE
+7.Click on Train button to train the dataset
+8.Click on Predict button to predict the image forgery
